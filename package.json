@@ -78,30 +78,30 @@
     "@types/tar": "^4.0.3",
     "@types/tar-stream": "^2.1.0",
     "@types/vscode": "^1.49.0",
-    "@typescript-eslint/eslint-plugin": "^3.10.1",
-    "@typescript-eslint/parser": "^3.10.1",
-    "css-loader": "^4.3.0",
-    "eslint": "^7.9.0",
+    "@typescript-eslint/eslint-plugin": "^8.63.0",
+    "@typescript-eslint/parser": "^8.63.0",
+    "css-loader": "^7.1.4",
+    "eslint": "^10.6.0",
     "eslint-config-prettier": "^6.11.0",
-    "eslint-plugin-react": "^7.20.6",
+    "eslint-plugin-react": "^7.37.5",
     "file-loader": "^6.1.0",
     "glob": "^7.1.6",
-    "mocha": "^8.1.3",
+    "mocha": "^11.7.6",
     "prettier": "^2.1.2",
     "typescript": "^3.8.3",
-    "vsce": "^1.79.5",
+    "vsce": "^1.103.1",
     "vscode-test": "^1.4.0",
-    "webpack": "^4.44.2",
-    "webpack-cli": "^3.3.12"
+    "webpack": "^5.108.4",
+    "webpack-cli": "^7.2.1"
   },
   "dependencies": {
-    "follow-redirects": "^1.13.0",
-    "lodash": "^4.17.20",
+    "follow-redirects": "^1.16.0",
+    "lodash": "^4.18.1",
     "react": "^16.13.1",
     "react-dom": "^16.13.1",
     "semantic-ui-css": "^2.4.1",
     "semantic-ui-react": "^1.2.1",
-    "tar": "^6.0.5"
+    "tar": "^7.5.16"
   },
   "prettier": {}
 }
